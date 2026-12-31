@@ -5,7 +5,7 @@ const skillGroups = [
   },
   {
     label: "systems & embedded",
-    skills: ["Embedded C/C++", "STM32", "Digital Logic"],
+    skills: ["Embedded C/C++", "STM32", "Digital Logic, Analog IC Design"],
   },
   {
     label: "tools",

@@ -9,7 +9,7 @@ const footerLinks = [
   },
   {
     label: "Resume",
-    href: "/Resume_Imade_Mark.pdf",
+    href: "/Resume_Imade Mark.pdf",
   },
   {
     label: "markimade01@gmail.com",

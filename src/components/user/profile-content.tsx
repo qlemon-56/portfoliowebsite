@@ -86,7 +86,7 @@ export function ProfileContent({ currentState }: ProfileContentProps) {
           </p>
           <p>
             In the next few years, I&apos;d love to work in a field that blends my
-            interests of programming and math and pushes me to keep learning.
+            interests of programming, math, and electronics and pushes me to keep learning.
           </p>
         </div>
       );
